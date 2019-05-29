@@ -5,7 +5,7 @@ node_modules/
 dist/
 
 **install packages**
-npm install webpack@4.19.1 --save-exact
+npm install webpack@4.19.1 --save-exact <br>
 npm install webpack-cli@2.0.9 --save-dev
 npm install style-loader@0.20.2 css-loader@0.28.10 --save-dev
 npm install html-webpack-plugin@3.0.6 --save-dev
